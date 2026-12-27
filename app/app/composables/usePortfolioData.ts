@@ -4,6 +4,24 @@ import type { Portfolio, Item } from '~/models/portfolio'
 export function usePortfolioData() {
     const items = ref<Item[]>([
         {
+            title: "PsstLink",
+            service: "Website",
+            content: [
+                "PsstLink lets you share passwords, API keys, and other sensitive text through a one-time link instead of leaving it in chat or email. Your secret is encrypted in the browser; the decryption key stays in the URL fragment and never hits our servers. Each link works once—after someone opens it, or when it expires, it’s deleted for good.",
+            ],
+            img: {
+                src: "/portfolio/psstlink.com.png",
+                alt: "PsstLink"
+            },
+            cta: {
+                title: "The Haunted Farm",
+                to: "https://hauntedfarm.com",
+                external: true,
+                icon: null,
+                displayText: "View Site"
+            }
+        },
+        {
             title: "The Haunted Farm",
             service: "Website",
             content: [
