@@ -55,7 +55,7 @@ export default defineNuxtConfig({
     },
 
     gtag: {
-        id: process.env.GAG_ID
+        id: 'G-ELCD5FEVDR'
     },
 
     nitro: {
